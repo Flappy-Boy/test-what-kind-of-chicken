@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>测测你是什么类型的小鸡</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="hero screen active" id="start-screen" aria-labelledby="app-title">
+      <div class="hero-art" aria-hidden="true">
+        <div class="sun"></div>
+        <div class="chick">
+          <div class="comb"></div>
+          <div class="eye left"></div>
+          <div class="eye right"></div>
+          <div class="beak"></div>
+          <div class="wing"></div>
+          <div class="foot left"></div>
+          <div class="foot right"></div>
+        </div>
+      </div>
+      <div class="hero-copy">
+        <p class="eyebrow">Chicken Personality Lab</p>
+        <h1 id="app-title">测测你是什么类型的小鸡</h1>
+        <p class="intro">20 个校园和二游选择题，看看你的贪吃、贪睡、贪玩、学习内卷和运动五维属性。</p>
+        <button class="primary-button" id="start-button" type="button">开始测试</button>
+      </div>
+    </section>
+
+    <section class="quiz screen" id="quiz-screen" aria-live="polite">
+      <header class="quiz-header">
+        <div>
+          <p class="eyebrow" id="question-count">Question 1 / 10</p>
+          <h2 id="question-title"></h2>
+        </div>
+        <div class="progress-track" aria-hidden="true">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+      </header>
+
+      <div class="options-grid" id="options-grid"></div>
+    </section>
+
+    <section class="result screen" id="result-screen" aria-labelledby="result-type">
+      <div class="result-main">
+        <p class="eyebrow">Your Chicken Type</p>
+        <h2 id="result-type"></h2>
+        <p class="commentary" id="result-commentary"></p>
+        <div class="action-row">
+          <button class="primary-button" id="restart-button" type="button">重新测试</button>
+        </div>
+      </div>
+
+      <div class="chart-panel">
+        <canvas id="radar-chart" width="560" height="560" aria-label="五维测试结果图"></canvas>
+        <div class="score-list" id="score-list"></div>
+      </div>
+    </section>
+  </main>
+
+  <script src="js/app.js"></script>
+</body>
+</html>
